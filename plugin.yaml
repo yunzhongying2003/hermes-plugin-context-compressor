@@ -1,0 +1,6 @@
+name: context-compressor
+version: "1.0.0"
+description: "Automatically compress large tool results (JSON arrays > 20 items) to save context tokens, with CCR reversible storage for data recovery. Fail-open — any error or non-applicable result passes through unchanged."
+author: "yunzhongying2003"
+hooks:
+  - transform_tool_result
